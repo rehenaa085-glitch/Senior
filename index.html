@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Profile Card</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fbfbf9;
+    font-family:Arial;
+}
+
+/* CARD */
+.card{
+    width:320px;
+    border-radius:20px;
+    background:#fffafa;
+    text-align:center;
+    overflow:hidden;
+    padding-bottom:50px;
+
+    animation: glowCard 3s infinite linear;
+}
+
+/* PROFILE IMAGE */
+.profile img{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    margin-top:-55px;
+    border:4px solid white;
+
+    animation: glowProfile 3s infinite linear;
+}
+
+/* COVER */
+.cover img{
+    width:100%;
+    height:140px;
+    object-fit:cover;
+}
+
+/* TEXT */
+h2{ margin:10px 0 5px; }
+p{ color:gray; font-size:14px; }
+
+/* SOCIAL */
+.social a{
+    margin:0 8px;
+    font-size:20px;
+    color:#333;
+}
+
+/* CARD GLOW */
+@keyframes glowCard {
+    0%   { box-shadow: 0 0 10px #b39dff; }
+    25%  { box-shadow: 0 0 15px #ffb3b3; }
+    50%  { box-shadow: 0 0 20px #ffb3b3;}
+    75%  { box-shadow: 0 0 15px #bff0c6; }
+    100% { box-shadow: 0 0 10px #d9c2ff; }
+}
+
+/* PROFILE GLOW */
+@keyframes glowProfile {
+    0%   { box-shadow: 0 0 8px #ffb3b3; }
+    25%  { box-shadow: 0 0 12px #b39dff; }
+    50%  { box-shadow: 0 0 16px #bff0c6; }
+    75%  { box-shadow: 0 0 12px #d9c2ff; }
+    100% { box-shadow: 0 0 8px #ffb3b3; }
+}
+.social a{
+    margin:0 8px;
+    font-size:30px;
+    text-decoration:none;
+}
+
+/* Facebook */
+.social a:nth-child(1){
+    color:#1877F2;
+}
+
+/* WhatsApp */
+.social a:nth-child(2){
+    color:#25D366;
+}
+
+/* Telegram */
+.social a:nth-child(3){
+    color:#229ED9;
+}
+
+/* Instagram (gradient feel - simple version) */
+.social a:nth-child(4){
+    color:#E1306C;
+}
+
+/* TikTok */
+.social a:nth-child(5){
+    color:#000000;
+}
+.social a:hover{
+    transform: scale(1.2);
+    transition: 0.3s;
+    filter: brightness(1.2);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="cover">
+        <img src="cover.png">
+    </div>
+
+    <div class="profile">
+        <img src="profile.png">
+    </div>
+
+    <h2>I am Bayzid Hossain</h2>
+    <p>a quiet echo in a noisy world,<br 
+Finding beauty in solitude where hearts softly unfold.<br>
+In this little earth, none are flawless,<br> none complete,
+Yet in broken pieces,<br> we find something bittersweet.<br>
+I walk alone, but never lost <br> my silence makes me whole🥰</p>
+
+    <div class="social">
+        <a href="https://www.facebook.com/share/1L5LdgRkGm/"><i class="fab fa-facebook"></i></a>
+        <a href="https://wa.me/8801600747319"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://t.me/bayzid1070"><i class="fab fa-telegram"></i></a>
+        <a href="https://www.instagram.com/quail.5069655?igsh=b2MzdWhzMHoydTQ2"><i class="fab fa-instagram"></i></a>
+        <a href="https://tiktok.com/@md.bayzidff10701518;" class="tiktok"><i class="fab fa-tiktok"></i></a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
